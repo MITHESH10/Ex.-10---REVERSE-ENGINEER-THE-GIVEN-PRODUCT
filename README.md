@@ -31,9 +31,7 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ### Output:
-
 <img width="1171" height="855" alt="Screenshot 2026-12-06 174028" src="https://github.com/user-attachments/assets/4738bcc1-919d-464d-9eac-869a3d7192b2" />
-
 
 ### Name: MITHESH K
 ### Register Number: 26011015
